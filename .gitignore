@@ -1,0 +1,26 @@
+# Copyrighted source material
+*.epub
+epubs/
+
+# Extracted copyrighted text
+analysis/*/raw-chapters/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*~
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Secrets
+.env
+*.log

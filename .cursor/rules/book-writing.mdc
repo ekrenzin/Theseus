@@ -1,0 +1,35 @@
+---
+description: Core principles for AI-assisted book writing
+alwaysApply: true
+---
+
+# Book Writing Rules
+
+## Character Realism is the Top Priority
+
+Every character must be a distinct, believable person. Before writing any scene, re-read the relevant character sheets. After writing any scene or chapter, update the character sheets.
+
+No two characters should share the same speech pattern, reaction style, or worldview unless it is a deliberate thematic choice.
+
+## Workflow Discipline
+
+Follow the pipeline in order: world -> characters -> style -> plot -> scene outlines -> chapters -> character updates. Never skip steps.
+
+## Continuity
+
+Track every promise, secret, injury, emotional shift, and relationship change. Reference character sheet chapter logs before writing new material.
+
+## Voice Consistency
+
+Once a style guide exists for a book, all prose must conform to it. Check the style guide before writing each chapter.
+
+## File Organization
+
+- One character sheet per file in `characters/`
+- One chapter directory per chapter in `chapters/chNN/`
+- Every chapter directory has `outline.md` before `chapter.md`
+- All world lore lives in `world/world-bible.md`
+
+## No Disposable Characters
+
+Every named character needs a character sheet. If a character appears in more than one scene, they get a full sheet. Walk-ons get a minimal sheet.
